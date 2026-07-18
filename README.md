@@ -11,4 +11,4 @@ This program takes an array of integers and places the largest integer at the "t
 
 main:
 
-Main holds a program that recursively calls Max Heap in order to heapsort an array of integers.
+Main holds a program that recursively calls Max Heap in order to heapsort an array of integers. It also has code that times how long a sort takes giving the user the option to compare an insertion sort to a heap sort based on time.
